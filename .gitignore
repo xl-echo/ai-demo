@@ -1,0 +1,28 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# 运行时数据（本地保留）
+data/
+logs/
+
+# 打包输出
+*.exe
+*.msi
+jre/
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
